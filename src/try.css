@@ -1,0 +1,372 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(
+    135deg,
+    #dfe9f3 0%,
+    #ffffff 100%
+  );
+  color: #222;
+}
+
+/* MAIN */
+
+.main {
+  min-height: 100vh;
+  padding: 30px;
+
+  background-image:
+    radial-gradient(circle at top left, #ffffff 10%, transparent 30%),
+    radial-gradient(circle at bottom right, #ffffff 10%, transparent 30%);
+}
+
+/* HEADER */
+
+.header {
+  text-align: center;
+  margin-bottom: 35px;
+  animation: fadeIn 0.8s ease;
+}
+
+.header h1 {
+  font-size: 38px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.header p {
+  color: #666;
+  font-size: 17px;
+  letter-spacing: 1px;
+}
+
+/* LAYOUT */
+
+.container {
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.left {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.right {
+  width: 55%;
+}
+
+/* CARD */
+
+.card {
+  background: rgba(255, 255, 255, 0.75);
+  border-radius: 22px;
+  padding: 24px;
+  border: 1px solid rgba(255,255,255,0.4);
+  box-shadow:
+    0 10px 25px rgba(0,0,0,0.08),
+    inset 0 0 0.5px rgba(255,255,255,0.7);
+
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px) scale(1.01);
+
+  box-shadow:
+    0 15px 35px rgba(0,0,0,0.12);
+}
+
+/* PROFILE */
+
+.profile {
+  text-align: center;
+}
+
+.profile h2 {
+  margin-bottom: 20px;
+}
+
+.profile img {
+  width: 130px;
+  border-radius: 50%;
+  padding: 8px;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+
+  margin-bottom: 20px;
+
+  transition: 0.4s;
+}
+
+.profile img:hover {
+  transform: rotate(5deg) scale(1.05);
+}
+
+.profile p {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+/* COUNTER */
+
+.counter {
+  text-align: center;
+}
+
+.counter h3 {
+  margin: 25px 0;
+  font-size: 22px;
+}
+
+.counter span {
+  font-size: 52px;
+  color: #2575fc;
+  font-weight: 700;
+}
+
+.btns {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+/* BUTTON */
+
+button {
+  border: none;
+  padding: 12px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+.green {
+  background: linear-gradient(135deg, #36d1dc, #5b86e5);
+  color: white;
+}
+
+.yellow {
+  background: linear-gradient(135deg, #f7971e, #ffd200);
+  color: #222;
+}
+
+.reset {
+  width: 100%;
+  margin-top: 18px;
+
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  color: white;
+}
+
+/* TODO */
+
+.task-heading {
+  text-align: center;
+  margin-bottom: 18px;
+  font-size: 28px;
+}
+
+/* INPUT AREA */
+
+.input-area {
+  display: flex;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.input-area input {
+  flex: 1;
+
+  padding: 14px;
+  border-radius: 12px;
+
+  border: 2px solid transparent;
+
+  outline: none;
+
+  font-size: 15px;
+
+  background: #f7f7f7;
+
+  transition: 0.3s;
+}
+
+.input-area input:focus {
+  border-color: #2575fc;
+  background: white;
+
+  box-shadow: 0 0 0 4px rgba(37,117,252,0.15);
+}
+
+.input-area button {
+  background: linear-gradient(135deg, #11998e, #38ef7d);
+  color: white;
+}
+
+/* PREVIEW */
+
+.preview {
+  color: #555;
+  font-size: 14px;
+}
+
+/* TODO CARD */
+
+.todo-card {
+  margin-top: 22px;
+}
+
+.todo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: white;
+
+  padding: 15px;
+  border-radius: 14px;
+
+  margin-top: 14px;
+
+  transition: 0.3s;
+}
+
+.todo:hover {
+  transform: translateX(5px);
+
+  box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+}
+
+.left-todo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.left-todo input {
+  width: 18px;
+  height: 18px;
+}
+
+.left-todo p {
+  font-size: 16px;
+}
+
+/* DELETE */
+
+.delete {
+  background: rgba(255,0,0,0.08);
+  color: red;
+
+  font-size: 20px;
+
+  width: 45px;
+  height: 45px;
+
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.delete:hover {
+  background: red;
+  color: white;
+}
+
+/* CONDITIONAL CARD */
+
+.empty {
+  margin-top: 22px;
+  text-align: center;
+}
+
+.empty p {
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* FOOTER */
+
+.footer {
+  margin-top: 40px;
+  text-align: center;
+
+  color: #555;
+  font-size: 15px;
+
+  padding-bottom: 10px;
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+  .container {
+    flex-direction: column;
+  }
+
+  .left,
+  .right {
+    width: 100%;
+  }
+
+  .header h1 {
+    font-size: 28px;
+  }
+
+  .task-heading {
+    font-size: 24px;
+  }
+
+  .input-area {
+    flex-direction: column;
+  }
+
+  .input-area button {
+    width: 100%;
+  }
+}

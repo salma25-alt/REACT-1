@@ -1,0 +1,215 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: #d9d9d9;
+}
+
+.main {
+  min-height: 100vh;
+  padding: 20px;
+
+}
+
+/* HEADER */
+
+.header {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.header h1 {
+  font-size: 32px;
+}
+
+
+/* LAYOUT */
+
+.container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.left {
+  width: 25%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.right {
+  width: 55%;
+}
+
+/* CARD */
+
+.card {
+  background: #efefef;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* PROFILE */
+
+
+
+.profile img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  margin: 20px 0;
+}
+
+.profile p {
+  margin-top: 8px;
+  font-size: 18px;
+}
+
+/* COUNTER */
+
+.counter {
+  text-align: center;
+}
+
+.counter h3 {
+  margin: 20px 0;
+}
+
+.counter span {
+  font-size: 40px;
+}
+
+.btns {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+button {
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  
+}
+
+.green {
+  background: #3d8b50;
+  color: white;
+}
+
+.yellow {
+  background: #c79b39;
+  color: white;
+}
+
+.reset {
+  margin-top: 15px;
+  width: 100%;
+  font-size: 17px;
+}
+
+/* TODO */
+
+.task-heading {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid gray;
+}
+
+.input-area button {
+  background: #4c9b60;
+  color: white;
+}
+
+.preview {
+  font-size: 14px;
+  color: #555;
+}
+
+.todo-card {
+  margin-top: 20px;
+}
+
+.todo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 12px;
+  border-radius: 10px;
+  margin-top: 12px;
+}
+
+.left-todo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.delete {
+  background: transparent;
+  font-size: 20px;
+}
+
+.empty {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* FOOTER */
+
+.footer {
+  text-align: center;
+  margin-top: 200px;
+  color: #444;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px) {
+
+  .container {
+    flex-direction: column;
+  }
+
+  .left,
+  .right {
+    width: 100%;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
